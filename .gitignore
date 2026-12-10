@@ -1,0 +1,7 @@
+# Secretos: nunca subas tu API key
+.env
+.env.*
+
+node_modules/
+*.log
+.DS_Store

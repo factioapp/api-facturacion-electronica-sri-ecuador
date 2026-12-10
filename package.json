@@ -1,0 +1,17 @@
+{
+  "name": "api-facturacion-electronica-sri-ecuador",
+  "version": "0.1.0",
+  "description": "Ejemplo mínimo: emite una factura de prueba por la API de facturación electrónica SRI de Factio (Bun + TypeScript, sin dependencias).",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "emitir": "bun run src/emitir.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.22",
+    "typescript": "^5.9.2"
+  }
+}
